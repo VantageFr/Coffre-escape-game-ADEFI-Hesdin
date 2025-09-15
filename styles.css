@@ -1,0 +1,40 @@
+/* styles.css */
+body {
+  background-color: #222;
+  color: #fff;
+  font-family: sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 50px;
+}
+
+.container {
+  max-width: 400px;
+  margin: auto;
+}
+
+.chest {
+  width: 200px;
+  height: 150px;
+  margin: 30px auto;
+  background-image: url('coffre-ferme.png'); /* image du coffre fermé */
+  background-size: cover;
+  transition: background-image 0.5s ease;
+}
+
+.chest.open {
+  background-image: url('coffre-ouvert.png'); /* image du coffre ouvert */
+}
+
+input[type="password"] {
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 10px;
+  width: 80%;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
