@@ -1,6 +1,6 @@
 // script.js
 
-const SECRET_CODE = "1234"; // Ton code secret ici
+const SECRET_CODE = "CharlesQuint"; // Ton code secret ici
 
 function checkCode() {
   const input = document.getElementById("codeInput").value;
@@ -17,3 +17,4 @@ function checkCode() {
     message.style.color = "red";
   }
 }
+
